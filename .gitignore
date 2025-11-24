@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Large files
+embeddings_100000.pt
+
+# IDE
+.vscode/
+.idea/

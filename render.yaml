@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: study-recommender
+    env: python
+    buildCommand: pip install -r recommender/requirements.txt
+    startCommand: gunicorn recommender.app:app
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.0
+      - key: RECOMMENDER_NUM_SAMPLES
+        value: 20000

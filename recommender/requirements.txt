@@ -1,0 +1,10 @@
+flask
+flask-cors
+sentence-transformers
+datasets
+pandas
+torch
+rank_bm25
+nltk
+faiss-cpu
+gunicorn
