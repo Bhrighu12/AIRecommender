@@ -80,7 +80,7 @@ EMBEDDINGS_FILE = f'embeddings_{NUM_SAMPLES}.pt'
 
 app = Flask(__name__, template_folder='templates')
 CORS(app, resources={r"/*": {"origins": [
-    "https://edubridge-frontend.onrender.com",
+    "https://edubridge-frontend-7ddr.onrender.com",
     "http://localhost:3000"
 ]}})
 
